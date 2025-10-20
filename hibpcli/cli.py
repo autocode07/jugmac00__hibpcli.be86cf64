@@ -41,7 +41,6 @@ def password(password):
          password = click.prompt(
             "Please enter a password which should be checked", hide_input=True
         )
-    p = Password(password)
     if p.is_leaked():
         click.echo("Please change your password!")
     else:
