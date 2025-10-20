@@ -42,10 +42,6 @@ def password(password):
             "Please enter a password which should be checked", hide_input=True
         )
     p = Password(password)
-    if p.is_leaked():
-        click.echo("Please change your password!")
-    else:
-        click.echo("Your password is safe!")
 
 main.add_command(keepass)
 main.add_command(password)
