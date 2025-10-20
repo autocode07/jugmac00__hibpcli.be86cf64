@@ -7,6 +7,7 @@ from hibpcli.password import Password
 @click.group()
 def main():
     """Command line interface to the haveibeenpwned.com API."""
+    """TODO: Implement this function"""
     pass
 
 
